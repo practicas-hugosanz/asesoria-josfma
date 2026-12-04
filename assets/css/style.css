@@ -214,9 +214,13 @@ html:not(.js) .nav__next, html:not(.js) .nav__ink { display: none; }
 .docs { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
 .docs__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: end; margin-bottom: var(--space-2xl); }
 .docs__head .lead { color: var(--color-ink-2); }
-.seg { display: flex; flex-wrap: wrap; gap: 0; border-bottom: var(--rule-ink) solid var(--color-rule-ink); }
+.seg { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 0; border-bottom: var(--rule-ink) solid var(--color-rule-ink); }
 .seg button { position: relative; min-height: 52px; padding: 0 var(--space-lg); border: 0; border-radius: 0; background: transparent; color: var(--color-muted); font-weight: 500; white-space: nowrap; cursor: pointer; transition: color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
 .seg { position: relative; }
+.seg::-webkit-scrollbar { display: none; }
+.seg.is-end { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 64px), transparent); }
+.seg.is-start { -webkit-mask-image: linear-gradient(to right, transparent, #000 64px); mask-image: linear-gradient(to right, transparent, #000 64px); }
+.seg.is-start.is-end { -webkit-mask-image: linear-gradient(to right, transparent, #000 64px, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to right, transparent, #000 64px, #000 calc(100% - 64px), transparent); }
 .seg__ink { position: absolute; left: 0; bottom: 0; width: 100px; height: 3px; background: var(--color-accent); transform-origin: left; transform: translateX(var(--x, 0)) scaleX(var(--w, 0)); transition: transform 620ms var(--ease-in-out); pointer-events: none; }
 .seg button:hover { color: var(--color-ink); background: var(--color-paper-3); }
 .seg button:active { color: var(--color-accent); }
@@ -329,3 +333,12 @@ html:not(.js) .seg { display: none; }
 .legal h1 { font-size: var(--text-display-s); max-width: 18ch; margin-bottom: var(--space-lg); }
 .legal h2 { font-size: var(--text-3xl); margin-top: var(--space-xl); }
 .fill--ink { color: var(--color-muted); }
+
+/* Aviso editable desde el panel (admin.html) */
+.aviso { position: relative; z-index: var(--z-raised); background: var(--color-accent); color: var(--color-accent-ink); }
+.aviso__in { display: flex; align-items: center; gap: var(--space-md); min-height: 48px; padding-block: var(--space-xs); }
+.aviso p { flex: 1; max-width: none; font-size: var(--text-sm); font-weight: 500; line-height: 1.4; }
+.aviso em { font-style: italic; color: var(--color-focus-on-accent); }
+.aviso__x { flex: none; width: 36px; height: 36px; border: 1px solid var(--color-accent-rule); background: transparent; color: inherit; font-size: 1.25rem; line-height: 1; cursor: pointer; }
+.aviso__x:hover { background: var(--color-accent-2); }
+.aviso__x:focus-visible { outline: 2px solid var(--color-focus-on-accent); outline-offset: 2px; }

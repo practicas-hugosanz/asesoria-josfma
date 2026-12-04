@@ -65,7 +65,7 @@
         { "@type": "Person", "name": "Francisco Manuel Sánchez Mollá", "jobTitle": "Abogado", "worksFor": { "@type": "LegalService", "name": "Sánchez y Mollá Abogados" }, "memberOf": { "@type": "Organization", "name": "Ilustre Colegio Provincial de la Abogacía de Alicante" }, "identifier": "Colegiado 6112" }
       ],
       "knowsLanguage": "es",
-      "knowsAbout": ["Asesoría fiscal", "Contabilidad", "Asesoría laboral", "Nóminas y Seguridad Social", "Impuesto sobre Sociedades", "IVA", "IRPF", "Declaración de la Renta", "Seguros sociales", "Seguros", "Escrituras", "Asesoría jurídica"],
+      "knowsAbout": ["Asesoría fiscal", "Contabilidad", "Asesoría laboral", "Nóminas y Seguridad Social", "Impuesto sobre Sociedades", "IVA", "IRPF", "Declaración de la Renta", "Seguros sociales", "Seguros", "Escrituras", "Asesoría jurídica", "Derecho penal", "Derecho civil", "Derecho de familia"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Servicios de asesoría",
@@ -75,7 +75,7 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asesoría laboral", "description": "Nóminas, seguros sociales, contratación, altas y bajas en la Seguridad Social." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seguros", "description": "Seguros para empresas, profesionales y particulares, y gestión de siniestros." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Escrituras", "description": "Preparación y tramitación de escrituras ante notaría y registro." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asesoría jurídica", "description": "En colaboración con Sánchez y Mollá Abogados, en el mismo edificio." } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asesoría jurídica", "description": "Derecho penal, civil y de familia, en colaboración con Sánchez y Mollá Abogados, en el mismo edificio." } }
         ]
       }
     },
@@ -109,7 +109,7 @@
       <a href="#contacto">Contacto</a>
       <span class="nav__ink" aria-hidden="true" data-ink></span>
     </nav>
-    <a class="nav__call" href="tel:+34965204077">965 204 077</a>
+    <a class="nav__call" href="tel:+34965204077" data-tel="0">965 204 077</a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span class="nav__icon" aria-hidden="true"><i></i><i></i></span><span data-menu-label>Menú</span></button>
   </div>
   <div class="menu" id="menu" hidden data-menu>
@@ -121,27 +121,29 @@
         <li style="--i:3"><a href="#documentacion">Documentación</a></li>
         <li style="--i:4"><a href="#contacto">Contacto</a></li>
       </ul>
-      <a class="btn menu__call" href="tel:+34965204077">Llamar al 965 204 077</a>
+      <a class="btn menu__call" href="tel:+34965204077" data-tel="0" data-tel-label="Llamar al {n}">Llamar al 965 204 077</a>
     </div>
   </div>
 </header>
+
+<div class="aviso" data-notice hidden><div class="container aviso__in"><p data-notice-text></p><button type="button" class="aviso__x" aria-label="Cerrar aviso" data-notice-close>&times;</button></div></div>
 
 <main id="main">
 
 <section class="hero" id="top">
   <div class="container hero__grid">
     <div class="hero__text">
-      <h1>Asesoría fiscal, contable y laboral en&nbsp;Alicante</h1>
-      <p class="lead">Gestión integral para empresas, autónomos y particulares desde 1987, con seguros y asesoría jurídica en el mismo despacho.</p>
+      <h1 data-c="hero.title">Asesoría fiscal, contable y laboral en&nbsp;Alicante</h1>
+      <p class="lead" data-c="hero.lead">Gestión integral para empresas, autónomos y particulares desde 1987, con seguros y asesoría jurídica en el mismo despacho.</p>
       <div class="actions">
-        <a class="btn" href="tel:+34965204077">Solicitar una reunión</a>
+        <a class="btn" href="tel:+34965204077" data-tel="0" data-tel-label="Solicitar una reunión">Solicitar una reunión</a>
         <a class="link" href="#servicios">Ver servicios</a>
       </div>
     </div>
 
     <div class="plazos" aria-labelledby="plazos-title">
       <div class="plazos__head">
-        <h2 class="plazos__title" id="plazos-title">Próximos plazos con Hacienda</h2>
+        <h2 class="plazos__title" id="plazos-title" data-c="plazos.title">Próximos plazos con Hacienda</h2>
         <p class="plazos__today">Hoy, <time data-today datetime="2026-11-15">15 de noviembre</time></p>
       </div>
       <ol class="plazos__list" data-plazos>
@@ -171,7 +173,7 @@
           <p class="plazo__who">Empresas y autónomos</p>
         </li>
       </ol>
-      <p class="plazos__note">Calendario general de la Agencia Tributaria. Preparamos y presentamos cada declaración de nuestros clientes dentro de plazo.</p>
+      <p class="plazos__note" data-c="plazos.note">Calendario general de la Agencia Tributaria. Preparamos y presentamos cada declaración de nuestros clientes dentro de plazo.</p>
     </div>
   </div>
 </section>
@@ -179,8 +181,8 @@
 <section class="stack" id="servicios" aria-labelledby="servicios-title">
   <div class="container stack__grid">
     <div class="stack__pane" data-rise data-reveal>
-      <h2 id="servicios-title">Servicios de asesoría para empresas y particulares</h2>
-      <p class="lead">Seis áreas atendidas desde un mismo despacho en el centro de Alicante.</p>
+      <h2 id="servicios-title" data-c="services.title">Servicios de asesoría para empresas y particulares</h2>
+      <p class="lead" data-c="services.lead">Seis áreas atendidas desde un mismo despacho en el centro de Alicante.</p>
       <ol class="stack__index" data-stack-index data-ledger data-reveal>
         <li><a href="#fiscal" aria-current="true"><span class="num">1</span>Fiscal</a></li>
         <li><a href="#contable"><span class="num">2</span>Contable</a></li>
@@ -192,7 +194,7 @@
       <a class="link stack__cta" href="#contacto">Solicitar una reunión</a>
     </div>
 
-    <div class="stack__sheets">
+    <div class="stack__sheets" data-sheets>
       <article class="sheet" id="fiscal" data-sheet>
         <h3 class="sheet__title">Asesoría fiscal</h3>
         <p class="sheet__lead">Planificación y presentación de impuestos para empresas, autónomos y particulares.</p>
@@ -246,10 +248,11 @@
 
       <article class="sheet sheet--juridica" id="juridica" data-sheet>
         <h3 class="sheet__title">Asesoría jurídica</h3>
-        <p class="sheet__lead">En colaboración con Sánchez y Mollá Abogados, en el mismo edificio.</p>
+        <p class="sheet__lead">Derecho penal, civil y de familia, en colaboración con Sánchez y Mollá Abogados, en el mismo edificio.</p>
         <dl class="sheet__rows" data-ledger data-reveal>
-          <div><dt>Empresas</dt><dd>Contratos, reclamación de deudas y sanciones</dd></div>
-          <div><dt>Particulares</dt><dd>Herencias, familia y arrendamientos</dd></div>
+          <div><dt>Penal</dt><dd>Denuncias y querellas, asistencia en juicios, delitos leves y de tráfico</dd></div>
+          <div><dt>Civil</dt><dd>Contratos, reclamación de deudas, herencias y arrendamientos</dd></div>
+          <div><dt>Familia</dt><dd>Separaciones y divorcios, custodia, pensiones y convenios reguladores</dd></div>
           <div><dt>Abogado</dt><dd>Francisco Manuel Sánchez Mollá, colegiado 6112</dd></div>
           <div><dt>Despacho</dt><dd><span class="placa" role="img" aria-label="Sánchez y Mollá Abogados" data-reveal><span class="placa__wordmark">SÁNCHEZ Y MOLLÁ</span><span class="placa__s">Abogados</span></span></dd></div>
         </dl>
@@ -268,7 +271,7 @@
     </figure>
     <div class="portal__text" data-rise data-reveal>
       <h2 id="juridico-title">Asesoría y despacho de abogados en el mismo edificio</h2>
-      <p class="lead">Asesoría JOSFMA trabaja junto a Sánchez y Mollá Abogados. Los asuntos fiscales y jurídicos de cada cliente se coordinan entre ambos despachos.</p>
+      <p class="lead">Asesoría JOSFMA trabaja junto a Sánchez y Mollá Abogados, especializados en derecho penal, civil y de familia. Los asuntos fiscales y jurídicos de cada cliente se coordinan entre ambos despachos.</p>
       <ul class="portal__pair" data-ledger data-reveal>
         <li>
           <svg class="portal__sign" viewBox="41 44 80 54" aria-hidden="true" focusable="false"><g><g class="lg-wall" fill="none" stroke="currentColor" stroke-width="0.95" stroke-linejoin="round"><g class="lg-course" style="--k:5"><polyline points="49,68.16 77,64.63 112.5,57.49"/><path d="M49 62.59V68.16M112.5 52.98V57.49"/><path d="M63 60.47V66.39M89.78 56.42V62.06M102.56 54.49V59.49"/></g><g class="lg-course" style="--k:4"><polyline points="49,73.73 77,70.9 112.5,61.99"/><path d="M49 68.16V73.73M112.5 57.49V61.99"/><path d="M56 67.28V73.02M70 65.51V71.61M82.68 63.49V69.48M96.17 60.77V66.09M108.24 58.34V63.06"/><polygon class="lg-solid" points="56.9,68.06 69.1,66.53 69.1,70.8 56.9,72.03"/><polygon class="lg-solid" points="97.07,61.49 107.34,59.42 107.34,62.38 97.07,64.96"/></g><g class="lg-course" style="--k:3"><polyline points="49,79.3 77,77.18 112.5,66.49"/><path d="M49 73.73V79.3M112.5 61.99V66.49"/><path d="M63 72.32V78.24M89.78 67.69V73.33M102.56 64.49V69.48"/><polygon class="lg-solid" points="49.9,74.54 62.1,73.31 62.1,77.4 49.9,78.33"/></g><g class="lg-course" style="--k:2"><polyline points="49,84.86 77,83.45 112.5,70.99"/><path d="M49 79.3V84.86M112.5 66.49V70.99"/><path d="M56 78.77V84.51M70 77.71V83.8M82.68 75.47V81.46M96.17 71.41V76.72M108.24 67.77V72.49"/><polygon class="lg-solid" points="90.68,73.96 101.66,70.65 101.66,73.9 90.68,77.75"/></g><g class="lg-course" style="--k:1"><polyline points="49,90.43 77,89.73 112.5,75.5"/><path d="M49 84.86V90.43M112.5 70.99V75.5"/><path d="M63 84.16V90.08M89.78 78.97V84.6M102.56 74.48V79.48"/><polygon class="lg-solid" points="56.9,85.37 69.1,84.75 69.1,89.03 56.9,89.33"/><polygon class="lg-solid" points="83.58,82.04 95.27,77.94 95.27,81.5 83.58,86.19"/></g><g class="lg-course" style="--k:0"><polyline points="49,96 77,96 112.5,80"/><path d="M49 90.43V96M112.5 75.5V80"/><path d="M56 90.26V96M70 89.9V96M82.68 87.45V93.44M96.17 82.04V87.36M108.24 77.2V81.92"/></g></g><g class="lg-slab" fill="currentColor"><polygon class="lg-solid" points="43,57 119,46 119,52 43,63.5"/></g></g></svg>
@@ -276,7 +279,7 @@
         </li>
         <li>
           <span class="portal__sign placa placa--s" aria-hidden="true"><span class="placa__wordmark">SÁNCHEZ Y MOLLÁ</span><span class="placa__s">Abogados</span></span>
-          <p><b>Sánchez y Mollá Abogados</b>Asesoría jurídica</p>
+          <p><b>Sánchez y Mollá Abogados</b>Penal, civil y familia</p>
         </li>
       </ul>
     </div>
@@ -286,10 +289,10 @@
 <section class="equipo" id="equipo" aria-labelledby="equipo-title">
   <div class="container equipo__grid">
     <div class="equipo__head" data-rise data-reveal>
-      <h2 id="equipo-title">Equipo profesional colegiado</h2>
-      <p class="lead">Los asuntos laborales y jurídicos los firman profesionales inscritos en sus colegios de Alicante.</p>
+      <h2 id="equipo-title" data-c="team.title">Equipo profesional colegiado</h2>
+      <p class="lead" data-c="team.lead">Los asuntos laborales y jurídicos los firman profesionales inscritos en sus colegios de Alicante.</p>
     </div>
-    <ol class="equipo__list" data-ledger data-reveal>
+    <ol class="equipo__list" data-ledger data-reveal data-team>
       <li class="miembro">
         <p class="miembro__num"><span>Colegiada</span><b class="mono">2416</b></p>
         <div class="miembro__body">
@@ -313,8 +316,8 @@
 <section class="docs" id="documentacion" aria-labelledby="docs-title">
   <div class="container">
     <div class="docs__head" data-rise data-reveal>
-      <h2 id="docs-title">Documentación para la primera reunión</h2>
-      <p class="lead">Con estos documentos revisamos su situación desde la primera cita.</p>
+      <h2 id="docs-title" data-c="docs.title">Documentación para la primera reunión</h2>
+      <p class="lead" data-c="docs.lead">Con estos documentos revisamos su situación desde la primera cita, tanto si ya es cliente de otra asesoría como si va a darse de alta.</p>
     </div>
     <div class="docs__switch" data-switch>
       <div class="seg" role="tablist" aria-label="Tipo de cliente" data-seg>
@@ -322,32 +325,67 @@
         <button type="button" role="tab" id="t-sociedad" aria-controls="p-sociedad" aria-selected="false" tabindex="-1">Sociedades</button>
         <button type="button" role="tab" id="t-particular" aria-controls="p-particular" aria-selected="false" tabindex="-1">Particulares</button>
         <button type="button" role="tab" id="t-plantilla" aria-controls="p-plantilla" aria-selected="false" tabindex="-1">Empleadores</button>
+        <button type="button" role="tab" id="t-alta-autonomo" aria-controls="p-alta-autonomo" aria-selected="false" tabindex="-1">Alta de autónomo</button>
+        <button type="button" role="tab" id="t-nueva-sociedad" aria-controls="p-nueva-sociedad" aria-selected="false" tabindex="-1">Nueva sociedad</button>
+        <button type="button" role="tab" id="t-juridico" aria-controls="p-juridico" aria-selected="false" tabindex="-1">Asuntos jurídicos</button>
         <span class="seg__ink" aria-hidden="true" data-seg-ink></span>
       </div>
       <div class="docs__panels">
         <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-autonomo" aria-labelledby="t-autonomo">
           <li>DNI o NIE</li>
           <li>Alta censal, modelo 036 o 037</li>
+          <li>Resolución de alta en el RETA</li>
           <li>Declaraciones del último ejercicio</li>
           <li>Facturas emitidas y recibidas</li>
+          <li>Libros registro, si los lleva</li>
         </ol>
         <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-sociedad" aria-labelledby="t-sociedad" data-hide>
           <li>Tarjeta de NIF de la sociedad</li>
           <li>Escrituras de constitución y poderes</li>
+          <li>DNI de los administradores</li>
           <li>Últimas cuentas anuales depositadas</li>
           <li>Impuesto sobre Sociedades del último ejercicio</li>
+          <li>Declaraciones trimestrales del año en curso</li>
         </ol>
         <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-particular" aria-labelledby="t-particular" data-hide>
           <li>DNI o NIE</li>
           <li>Última declaración de la Renta</li>
           <li>Certificados de retenciones del año</li>
           <li>Referencia catastral de la vivienda</li>
+          <li>Recibos de hipoteca o alquiler</li>
+          <li>Datos de hijos y mayores a su cargo</li>
         </ol>
         <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-plantilla" aria-labelledby="t-plantilla" data-hide>
           <li>Código de cuenta de cotización</li>
           <li>DNI y número de la Seguridad Social del trabajador</li>
           <li>Convenio colectivo aplicable</li>
           <li>Tipo de contrato, jornada y salario</li>
+          <li>Categoría profesional y fecha de inicio</li>
+          <li>Cuenta bancaria del trabajador</li>
+        </ol>
+        <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-alta-autonomo" aria-labelledby="t-alta-autonomo" data-hide>
+          <li>DNI o NIE</li>
+          <li>Número de la Seguridad Social</li>
+          <li>Actividad que va a ejercer y fecha de inicio</li>
+          <li>Dirección del local o domicilio de la actividad</li>
+          <li>Contrato de alquiler del local, si lo hay</li>
+          <li>Cuenta bancaria para domiciliar las cuotas</li>
+        </ol>
+        <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-nueva-sociedad" aria-labelledby="t-nueva-sociedad" data-hide>
+          <li>DNI o NIE de cada socio</li>
+          <li>Tres propuestas de nombre para la sociedad</li>
+          <li>Actividad u objeto social</li>
+          <li>Domicilio social</li>
+          <li>Capital y reparto entre los socios</li>
+          <li>Quién será el administrador</li>
+        </ol>
+        <ol class="docs__list" data-ledger data-reveal role="tabpanel" id="p-juridico" aria-labelledby="t-juridico" data-hide>
+          <li>DNI o NIE</li>
+          <li>Resumen por escrito de lo ocurrido, con fechas</li>
+          <li>Citaciones, notificaciones o sentencias recibidas</li>
+          <li>Contratos, facturas o documentos relacionados</li>
+          <li>Penal: denuncia o atestado, si existe</li>
+          <li>Familia: libro de familia y convenio regulador o sentencia anterior</li>
         </ol>
       </div>
     </div>
@@ -360,17 +398,15 @@
       <h2 id="contact-title">Solicite una primera reunión</h2>
       <p class="lead">Le atendemos en nuestro despacho de la avenida de Salamanca, en el centro de Alicante.</p>
       <div class="actions">
-        <a class="btn" href="tel:+34965204077">Llamar al 965 204 077</a>
-        <a class="link" href="https://www.google.com/maps?cid=8652803770600536135" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn" href="tel:+34965204077" data-tel="0" data-tel-label="Llamar al {n}">Llamar al 965 204 077</a>
+        <a class="link" data-maps href="https://www.google.com/maps?cid=8652803770600536135" target="_blank" rel="noopener">Cómo llegar</a>
       </div>
     </div>
     <dl class="contact__rows" data-ledger data-reveal>
-      <div><dt>Dirección</dt><dd>Av. de Salamanca, 31, entlo. dcha.<br>03005 Alicante</dd></div>
-      <div><dt>Teléfonos</dt><dd class="contact__tels"><a href="tel:+34965204077">965 204 077</a><a href="tel:+34965201388">965 201 388</a><a href="tel:+34691308907">691 308 907</a></dd></div>
-      <div><dt>Correo</dt><dd><a href="mailto:asesoriajosfma@hotmail.com">asesoriajosfma@hotmail.com</a></dd></div>
-      <div><dt>Horario</dt><dd><span class="fill" data-fill="horario">Horario por confirmar</span></dd></div>
-      <div><dt>TRAM</dt><dd>Parada de Luceros</dd></div>
-    </dl>
+      <div><dt>Dirección</dt><dd data-addr>Av. de Salamanca, 31, entlo. dcha.<br>03005 Alicante</dd></div>
+      <div><dt>Teléfonos</dt><dd class="contact__tels"><a href="tel:+34965204077" data-tel="0">965 204 077</a><a href="tel:+34965201388" data-tel="1">965 201 388</a><a href="tel:+34691308907" data-tel="2">691 308 907</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:asesoriajosfma@hotmail.com" data-mail>asesoriajosfma@hotmail.com</a></dd></div>
+      <div><dt>Horario</dt><dd data-hours><span class="fill" data-fill="horario">Horario por confirmar</span></dd></div>    </dl>
   </div>
 </section>
 
@@ -384,12 +420,11 @@
     </div>
     <address class="footer__nap">
       <b>Asesoría JOSFMA</b>
-      Avenida de Salamanca, 31, entlo. dcha.<br>
-      03005 Alicante<br>
-      <a href="tel:+34965204077">965 204 077</a>
-      <a href="tel:+34965201388">965 201 388</a>
-      <a href="tel:+34691308907">691 308 907</a>
-      <a href="mailto:asesoriajosfma@hotmail.com">asesoriajosfma@hotmail.com</a>
+      <span data-addr>Avenida de Salamanca, 31, entlo. dcha.<br>03005 Alicante</span><br>
+      <a href="tel:+34965204077" data-tel="0">965 204 077</a>
+      <a href="tel:+34965201388" data-tel="1">965 201 388</a>
+      <a href="tel:+34691308907" data-tel="2">691 308 907</a>
+      <a href="mailto:asesoriajosfma@hotmail.com" data-mail>asesoriajosfma@hotmail.com</a>
     </address>
     <nav class="footer__links" aria-label="Pie de página">
       <a href="#servicios">Servicios</a>
@@ -403,6 +438,7 @@
   </div>
 </footer>
 
+<script src="assets/js/content.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
