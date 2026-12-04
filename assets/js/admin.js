@@ -19,7 +19,7 @@
     del(k) { try { sessionStorage.removeItem(k); } catch (e) { } },
   };
 
-  const REPO = 'MakeWeb0/asesoria-josfma';
+  const REPO = 'practicas-hugosanz/asesoria-josfma';
   const BRANCH = 'main';
   const MESES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
   const CORTOS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
